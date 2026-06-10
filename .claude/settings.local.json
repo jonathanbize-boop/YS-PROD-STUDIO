@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ysprodstudio.fr)",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\hero-1.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC08533-scaled.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\hero-2.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC08834-scaled.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\hero-3.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC08786-scaled.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\hero-4.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC03850-5-scaled.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\portrait-1.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC0739-683x1024.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\portrait-2.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC01803-748x1024.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\portrait-3.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC01431-713x1024.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\portrait-4.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC07248.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\portrait-5.jpeg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/DSC08711.jpeg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\gallery-1.jpg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/2ba6491057106e4cafa478dd4866a3c8284490de.jpg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\gallery-2.jpg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/9bd08c21337bc60832b6ef64a80ef77c7d9b1199.jpg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\gallery-3.jpg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/5d626514c72e572e08625baa64e74042b38e317b.jpg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\gallery-4.jpg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/2391d3608ccf2de3179891621f7087f9736bf8e1.jpg\")",
+      "Bash(curl -L -s -o \"C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\assets\\\\img\\\\gallery-5.jpg\" \"https://ysprodstudio.fr/wp-content/uploads/2026/02/99120c94a3cd209862ac787170cc7b229a9a088a.jpg\")",
+      "Bash(mkdir -p 'C:\\\\Users\\\\jobiz\\\\OneDrive\\\\Bureau\\\\httpsysprodstudio.fr\\\\.claude')",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
